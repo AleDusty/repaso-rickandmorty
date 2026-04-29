@@ -1,0 +1,15 @@
+.spacer {
+  flex: 1 1 auto; /* Esto empuja el selector de idiomas a la derecha */
+}
+
+mat-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+mat-button-toggle-group {
+  margin-left: 15px;
+  background-color: white;
+}

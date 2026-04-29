@@ -1,0 +1,17 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1; /* Esto obliga al contenido a expandirse y empujar el footer al fondo */
+  display: block;
+  padding-bottom: 50px; /* Espacio para que el footer no tape el último card */
+}
+
+app-character-list {
+  display: block;
+  margin-top: 20px;
+  min-height: 500px; /* Para que el footer no suba hasta arriba */
+}

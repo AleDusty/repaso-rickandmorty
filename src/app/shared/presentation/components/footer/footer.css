@@ -1,0 +1,14 @@
+footer {
+  background-color: #212121;
+  color: #ffffff;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  margin-top: auto; /* Ayuda a que se mantenga abajo si usas flex en el contenedor padre */
+}
+
+footer p {
+  margin: 5px 0;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+}

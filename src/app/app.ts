@@ -1,12 +1,22 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, inject } from '@angular/core';
+import { Toolbar } from './shared/presentation/components/toolbar/toolbar';
+import { Footer } from './shared/presentation/components/footer/footer';
+import { CharacterList } from './characters/presentation/components/character-list/character-list';
+import { TranslateService } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [Toolbar, Footer, CharacterList],
+
   templateUrl: './app.html',
+
   styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('untitled4');
+export class AppComponent {
+  private translate = inject(TranslateService);
+  constructor() {
+    this.translate.setDefaultLang('en');
+    this.translate.use('en');
+  }
 }
